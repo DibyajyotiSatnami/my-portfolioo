@@ -145,14 +145,6 @@ export const projects: Project[] = [
     palette: ["#2fbf71", "#d9a441", "#06140d"],
   },
   {
-    title: "Chatori Pickle",
-    kind: "Homemade achar, Guwahati",
-    services: ["Website Development", "Google Maps SEO"],
-    year: "2026",
-    url: "https://dibyajyotisatnami.github.io/chatori/",
-    palette: ["#ff3d3d", "#ffb02e", "#1a0606"],
-  },
-  {
     title: "Axom Heritage Tea",
     kind: "Premium Assam tea brand",
     services: ["Website Development", "Digital Marketing"],
@@ -189,7 +181,7 @@ export const projects: Project[] = [
     kind: "Hand-painted mekhela sador & bridal dupattas",
     services: ["Website Development", "Digital Marketing"],
     year: "2026",
-    url: "https://dibyajyotisatnami.github.io/ND-Attire-Demo-Website/",
+    url: "https://dibyajyotisatnami.github.io/ND-attire/",
     palette: ["#ff5fa2", "#ffb86b", "#1c0812"],
   },
   {
