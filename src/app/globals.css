@@ -1520,6 +1520,7 @@ html.has-cursor * {
 .work-counter {
   color: var(--muted);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 .work-counter b {
   color: var(--fg);
@@ -1546,7 +1547,7 @@ html.has-cursor * {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.5rem;
+  padding: 0.5rem 0.3rem;
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.1em;
