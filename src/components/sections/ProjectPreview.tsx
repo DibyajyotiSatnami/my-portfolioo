@@ -1,8 +1,9 @@
 import type { Project } from "@/content/site";
 
-const hostname = (url: string) => {
+const displayUrl = (url: string) => {
   try {
-    return new URL(url).hostname.replace(/^www\./, "");
+    const { hostname, pathname } = new URL(url);
+    return (hostname + pathname).replace(/^www\./, "").replace(/\/$/, "");
   } catch {
     return url;
   }
@@ -25,7 +26,7 @@ export function ProjectPreview({ project, variant }: { project: Project; variant
           <i />
           <i />
         </span>
-        <span className="preview-url">{hostname(project.url)}</span>
+        <span className="preview-url">{displayUrl(project.url)}</span>
       </div>
 
       <div className="preview-viewport">
